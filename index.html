@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>StudyNotes - Your Digital Notebook</title>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <h1>StudyNotes</h1>
+            </div>
+            <button id="themeToggle" class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Tab Navigation -->
+        <div class="tab-navigation">
+            <button class="tab-btn active" data-tab="notes">
+                <i class="fas fa-sticky-note"></i>
+                Notes
+            </button>
+            <button class="tab-btn" data-tab="sticky">
+                <i class="fas fa-thumbtack"></i>
+                Sticky Notes
+            </button>
+        </div>
+
+        <!-- Notes Section -->
+        <section id="notes" class="tab-content active">
+            <div class="notes-header">
+                <h2>My Notes</h2>
+                <button class="add-btn" id="addNoteBtn">
+                    <i class="fas fa-plus"></i>
+                    Add Note
+                </button>
+            </div>
+            <div id="notesGrid" class="notes-grid"></div>
+        </section>
+
+        <!-- Sticky Notes Section -->
+        <section id="sticky" class="tab-content">
+            <div class="sticky-header">
+                <h2>Sticky Notes</h2>
+                <button class="add-btn" id="addStickyBtn">
+                    <i class="fas fa-plus"></i>
+                    Add Sticky
+                </button>
+            </div>
+            <div id="stickyContainer" class="sticky-container"></div>
+        </section>
+    </div>
+
+    <!-- Add/Edit Note Modal -->
+    <div id="noteModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Add New Note</h3>
+                <button class="close-btn" id="closeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <input type="text" id="noteTitle" placeholder="Note Title" class="note-input">
+                <textarea id="noteContent" placeholder="Write your note here..." class="note-textarea"></textarea>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-cancel" id="cancelBtn">Cancel</button>
+                <button class="btn btn-save" id="saveNoteBtn">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Add Button -->
+    <button class="floating-btn" id="floatingAddBtn">
+        <i class="fas fa-plus"></i>
+    </button>
+
+    <script src="first.js"></script>
+</body>
+</html>
